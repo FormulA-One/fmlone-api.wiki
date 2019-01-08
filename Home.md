@@ -3,7 +3,7 @@ INEX 行情、交易API
 签名规范
 API Reference
 1、接口说明
-https://api.inex.exchange/api_v2/
+http://api.fml.one/api_v2/
 
 2、签名规范
 签名生成的通用步骤如下：
