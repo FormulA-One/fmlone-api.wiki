@@ -3,10 +3,10 @@
 * 签名规范
 * API Reference
 
-## 1、接口说明
+### 1、接口说明
 http://api.fml.one/api_v2/
 
-## 2、签名规范
+### 2、签名规范
 签名生成的通用步骤如下：
 
 第一步，设所有发送或者接收到的数据为集合M，将集合M内非空参数值的参数按照参数名ASCII码从小到大排序（字典序），使用URL键值对的格式（即key1=value1&key2=value2…）拼接成字符串stringA。
@@ -53,7 +53,7 @@ sign=strtoupper(hash_hmac('sha256', stringSignTemp, key)) //注：HMAC-SHA256签
 
 Inex API接口协议中包含字段nonce_str，主要保证签名不可预测，随机数固定为16位
 
-## 3、API Reference
+### 3、API Reference
 
 <table>
 <thead>
