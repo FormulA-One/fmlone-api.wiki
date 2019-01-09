@@ -49,4 +49,5 @@ sign=strtoupper(hash_hmac('sha256', stringSignTemp, key)) //注：HMAC-SHA256签
     "pair_id": "12",
     "sign": "18E0B2015B90AD7B24120F4F6626AFA04810F796C4DCE7202E4DAA692A9F04A7"
 }`
+
 Inex API接口协议中包含字段nonce_str，主要保证签名不可预测，随机数固定为16位
