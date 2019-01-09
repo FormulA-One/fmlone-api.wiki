@@ -42,6 +42,7 @@ stringSignTemp=stringA+"&key=JBWTupkTxoxeE1xGH58k9AWRAE3EDbST" //注：key为密
 sign=strtoupper(hash_hmac('sha256', stringSignTemp, key)) //注：HMAC-SHA256签名方式
 
 最终得到最终发送的数据：
+
 `
 {
     "api_key": "379167147529601024",
