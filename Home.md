@@ -42,17 +42,82 @@ stringSignTemp=stringA+"&key=JBWTupkTxoxeE1xGH58k9AWRAE3EDbST" //注：key为密
 sign=strtoupper(hash_hmac('sha256', stringSignTemp, key)) //注：HMAC-SHA256签名方式
 
 最终得到最终发送的数据：
-
-`
+<pre>
 {
     "api_key": "379167147529601024",
     "nonce_str": "7FdcmsIbvRtLJ5xN",
     "pair_id": "12",
     "sign": "18E0B2015B90AD7B24120F4F6626AFA04810F796C4DCE7202E4DAA692A9F04A7"
 }
-`
+</pre>
 
 Inex API接口协议中包含字段nonce_str，主要保证签名不可预测，随机数固定为16位
 
 ## 3、API Reference
 
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2mcreateorder">POST /api_v2/mCreateOrder</a></td>
+<td>创建委托</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2mcancelorder">POST /api_v2/mCancelOrder</a></td>
+<td>撤销一个订单</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail">POST /api_v2/mCancelOrderAll</a></td>
+<td>撤销当前委托订单</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderdetail">POST /api_v2/mOrderDetail</a></td>
+<td>查询一个订单详情</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2morderlist">POST /api_v2/mOrderList</a></td>
+<td>查询当前委托</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2massets">POST /api_v2/mAssets</a></td>
+<td>查询当前用户的所有账户</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#post-api_v2masset">POST /api_v2/mAsset</a></td>
+<td>查询指定账户的余额</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mquotation">GET /api_v2/mQuotation</a></td>
+<td>查询牌价</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mdepth">GET /api_v2/mDepth</a></td>
+<td>查询深度</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2morderbook">GET /api_v2/mOrderBook</a></td>
+<td>查询交易历史</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mallquotation">GET /api_v2/mAllQuotation</a></td>
+<td>查询所有牌价</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mkline">GET /api_v2/mKline</a></td>
+<td>查询K线</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mcoin">GET /api_v2/mCoin</a></td>
+<td>查询币</td>
+</tr>
+<tr>
+<td><a href="https://github.com/InfluenceChain/inex-api/wiki/API-Reference#get-api_v2mpair">GET /api_v2/mPair</a></td>
+<td>查询交易对</td>
+</tr>
+</tbody>
+</table>
