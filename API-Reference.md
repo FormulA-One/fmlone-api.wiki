@@ -51,7 +51,7 @@
 <td>查询交易历史</td>
 </tr>
 <tr>
-<td><a href="https://github.com/FormulA-One/fmlone-api/wiki/API-Reference#get-api_v2mallquotation">GET /api_v2/mAllQuotation</a></td>
+<td><a href="https://github.com/FormulA-One/fmlone-api/wiki/API-Reference#get-api_v2mquotationall">GET /api_v2/mAllQuotation</a></td>
 <td>查询所有牌价</td>
 </tr>
 <tr>
