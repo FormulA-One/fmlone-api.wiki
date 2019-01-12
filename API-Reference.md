@@ -587,6 +587,12 @@ Reponse:
 <td>16位随机字符串</td>
 </tr>
 <tr>
+<td>status</td>
+<td>true</td>
+<td>int</td>
+<td>状态ID</td>
+</tr>
+<tr>
 <td>page</td>
 <td>true</td>
 <td>string</td>
