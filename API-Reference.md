@@ -694,6 +694,7 @@ Reponse:
         "api_key": "379167147529601024",
         "limit": "2",
         "nonce_str": "FlWA72Cls4qkZx6Y",
+        "status": 1, // 委托单状态，1:委托中，2:已成交，3:部分成交，4:已撤销
         "page": "1",
         "pair_id": "29",
         "sign": "7F74B661E2AB03D7A3D5F2A0927F201D8E1B09F5DD9CC33540E38BBD96E36D53"
