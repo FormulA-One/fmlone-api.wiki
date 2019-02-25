@@ -4,7 +4,7 @@
 * API Reference
 
 ### 1、接口说明
-https://api.fml.one/api_v2/
+https://www.fexx.io/api_v2/
 
 ### 2、签名规范
 签名生成的通用步骤如下：
